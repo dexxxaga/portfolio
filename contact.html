@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Cecil Chatwind</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-gamepad me-2"></i>Cecil Chatwind
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="contact-page py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h1 class="mb-4 fade-in">Get in Touch</h1>
+                    
+                    <div class="row">
+                        <div class="col-md-6 fade-in">
+                            <div class="contact-info mb-5">
+                                <h3 class="mb-4">Contact Info</h3>
+                                
+                                <div class="contact-item mb-4">
+                                    <h5><i class="fas fa-envelope text-red me-2"></i>Email</h5>
+                                    <p>cecil.chatwind2817@gmail.com</p>
+                                </div>
+                                
+                                <div class="contact-item mb-4">
+                                    <h5><i class="fab fa-github text-red me-2"></i>GitHub</h5>
+                                    <p>github.com/dexxxaga</p>
+                                </div>
+                                
+                                <div class="contact-item mb-4">
+                                    <h5><i class="fab fa-linkedin text-red me-2"></i>LinkedIn</h5>
+                                    <p>linkedin.com/in/cecil-chatwind-948a25266</p>
+                                </div>
+                                
+                                <div class="contact-item mb-4">
+                                    <h5><i class="fas fa-map-marker-alt text-red me-2"></i>Availability</h5>
+                                    <p>Open to collaborations, freelance work, and full-time opportunities</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 fade-in" style="animation-delay: 0.2s;">
+                            <div class="contact-form">
+                                <h3 class="mb-4">Send a Message</h3>
+                                <form id="contactForm">
+                                    <div class="mb-3">
+                                        <input type="text" class="input-field" placeholder="Your Name" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="email" class="input-field" placeholder="Your Email" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="text" class="input-field" placeholder="Subject" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <textarea class="input-field" rows="5" placeholder="Your Message" required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100">
+                                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-5 fade-in" style="animation-delay: 0.4s;">
+                        <h4 class="mb-4">Let's collab, HELL YEAH!</h4>
+                        <p>Whether you're looking for a collab, advice or just want to chat about game development or games, I'd love to hear from you!</p>
+                        <a href="projects.html" class="btn btn-outline-light mt-3">
+                            <i class="fas fa-gamepad me-2"></i>Check out my work
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I\'ll get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
